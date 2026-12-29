@@ -30,11 +30,13 @@ This project analyzes Superstore sales data using Microsoft Power BI to understa
 - Total Customers
 
 ## Dashboard Analysis
-- Sales by Region
-- Sales by Category
-- Sales by Customer Segment
-- Profit by Category and Segment
-- Year-wise filtering
+
+- Sales Performance by Region
+- Sales Analysis by Product Category
+- Sales Distribution by Customer Segment
+- Profit Analysis by Category and Customer Segment
+- Monthly Sales Trends by Year (January–December)
+- Interactive Year and Region Filtering
 
 ## Business Insights
 - Furniture profitability varies across years, with losses observed in certain periods in certain segments.
